@@ -4,7 +4,7 @@ Este repositório contém um resumo dos principais conceitos estudados no **Mód
 
 ---
 
-## 📘 Conteúdo
+ 📘 Conteúdo
 
 - Conceito de Roteamento
 - Tabela de Roteamento
@@ -17,7 +17,7 @@ Este repositório contém um resumo dos principais conceitos estudados no **Mód
 
 ---
 
-### 🔀 Roteamento
+ 🔀 Roteamento
 
 Roteamento é o processo de **determinar o melhor caminho para que pacotes de dados cheguem ao destino em uma rede**.
 
@@ -35,7 +35,7 @@ Cada roteador utiliza uma **tabela de roteamento** para decidir para onde enviar
 
 ---
 
-### 🧭 Tabela de Roteamento
+ 🧭 Tabela de Roteamento
 
 A tabela de roteamento contém informações sobre:
 
@@ -52,7 +52,7 @@ Exemplo:
 
 ---
 
-### 🔹 Roteamento Estático
+ 🔹 Roteamento Estático
 
 O **roteamento estático** é configurado manualmente pelo administrador.
 
@@ -73,7 +73,7 @@ Desvantagens:
 
 ---
 
-### 🔹 Roteamento Dinâmico
+ 🔹 Roteamento Dinâmico
 
 No roteamento dinâmico os roteadores **trocam informações automaticamente** para atualizar suas tabelas de roteamento.
 
@@ -94,7 +94,7 @@ network 172.17.0.0
 
 ---
 
-### 🌐 Rota Default
+ 🌐 Rota Default
 
 A **rota default** é utilizada quando o roteador não possui uma rota específica para o destino.
 
@@ -108,7 +108,7 @@ Isso significa que **todo tráfego desconhecido será enviado para esse gateway*
 
 ---
 
-### 🔗 PPP (Point-to-Point Protocol)
+ 🔗 PPP (Point-to-Point Protocol)
 
 O **PPP** é um protocolo usado para comunicação direta entre dois dispositivos em links WAN.
 
@@ -123,23 +123,23 @@ no shutdown
 
 ---
 
-### 🔐 Autenticação PPP
+ 🔐 Autenticação PPP
 
 O PPP suporta dois tipos de autenticação.
 
-## PAP
+ PAP
 
 * Envia usuário e senha em texto
 * Menos seguro
 
-### CHAP
+ CHAP
 
 * Usa criptografia
 * Mais seguro
 
 ---
 
-### 🧩 Frame Relay
+ 🧩 Frame Relay
 
 O **Frame Relay** é uma tecnologia de rede WAN utilizada para comunicação entre diferentes locais.
 
@@ -151,7 +151,7 @@ Características:
 
 ---
 
-### 📚 Conclusão
+ 📚 Conclusão
 
 Neste módulo foram apresentados os conceitos fundamentais de **roteamento e comunicação entre redes**, incluindo configuração de rotas, protocolos de roteamento e tecnologias de WAN.
 
@@ -165,7 +165,7 @@ Este documento apresenta um resumo dos principais conceitos estudados no **Módu
 
 
 
-### 📘 Conteúdo
+ 📘 Conteúdo
 
 - PPP (Point-to-Point Protocol)
 - Configuração do PPP
@@ -177,13 +177,13 @@ Este documento apresenta um resumo dos principais conceitos estudados no **Módu
 
 ---
 
-### 🔗 PPP (Point-to-Point Protocol)
+ 🔗 PPP (Point-to-Point Protocol)
 
 O **PPP (Point-to-Point Protocol)** é um protocolo utilizado para comunicação direta entre dois dispositivos em um link ponto-a-ponto.
 
 Ele é muito utilizado em conexões **WAN** entre roteadores.
 
-## Características do PPP
+ Características do PPP
 
 - Suporte a autenticação
 - Controle de erros
@@ -192,7 +192,7 @@ Ele é muito utilizado em conexões **WAN** entre roteadores.
 
 ---
 
-### ⚙️ Configuração do PPP
+ ⚙️ Configuração do PPP
 
 Exemplo de configuração em um roteador Cisco:
 
@@ -211,11 +211,11 @@ Router(config-if)# clock rate 64000
 
 ---
 
-### 🔐 Autenticação PPP
+ 🔐 Autenticação PPP
 
 O protocolo PPP suporta dois tipos principais de autenticação:
 
-## PAP (Password Authentication Protocol)
+ PAP (Password Authentication Protocol)
 
 * Envia usuário e senha em **texto simples**
 * Menos seguro
@@ -232,7 +232,7 @@ ppp pap sent-username R1 password cisco
 
 ---
 
-### CHAP (Challenge Handshake Authentication Protocol)
+ CHAP (Challenge Handshake Authentication Protocol)
 
 * Utiliza **hash criptográfico**
 * Mais seguro que PAP
@@ -247,7 +247,7 @@ ppp authentication chap
 ```
 ---
 
-### 🗜 Compressão PPP
+ 🗜 Compressão PPP
 
 O PPP permite compressão de dados para melhorar o desempenho da rede.
 
@@ -265,13 +265,13 @@ ppp compress stac
 
 ---
 
-### 🧩 Frame Relay
+ 🧩 Frame Relay
 
 O **Frame Relay** é uma tecnologia de rede WAN baseada em **comutação de pacotes**.
 
 Ele permite que vários usuários compartilhem a mesma infraestrutura de rede.
 
-### Características
+ Características
 
 * Usa **circuitos virtuais (PVC)**
 * Compartilhamento de banda
@@ -280,7 +280,7 @@ Ele permite que vários usuários compartilhem a mesma infraestrutura de rede.
 
 ---
 
-### ⚙️ Configuração básica Frame Relay
+ ⚙️ Configuração básica Frame Relay
 
 Exemplo de configuração:
 
@@ -296,7 +296,7 @@ Nesse exemplo:
 
 ---
 
-### ✅ Vantagens do Frame Relay
+ ✅ Vantagens do Frame Relay
 
 * Maior velocidade de transmissão
 * Melhor uso da banda
@@ -304,7 +304,7 @@ Nesse exemplo:
 
 ---
 
-### ❌ Desvantagens do Frame Relay
+ ❌ Desvantagens do Frame Relay
 
 * Não possui controle de fluxo
 * Não possui controle de erros
@@ -312,7 +312,7 @@ Nesse exemplo:
 
 ---
 
-### 📚 Conclusão
+ 📚 Conclusão
 
 No **Módulo 2 de Redes 2**, são abordados protocolos e tecnologias utilizadas em **conexões WAN**, com foco no PPP e Frame Relay.
 
@@ -320,7 +320,7 @@ Esses conhecimentos são essenciais para a configuração e administração de *
 
 ---
 
-### 👨‍💻 Autor
+ 👨‍💻 Autor
 
 Material de estudo da disciplina **Redes 2 – SENAC**.
 
