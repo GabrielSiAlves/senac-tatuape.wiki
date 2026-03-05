@@ -326,3 +326,160 @@ Material de estudo da disciplina **Redes 2 – SENAC**.
 
 ---
 
+
+# Módulo 3
+
+Este documento apresenta os principais conceitos estudados no **Módulo 3 da disciplina Redes 2**, com foco em **segmentação de redes utilizando VLANs e configuração de switches**.
+
+---
+
+ 📘 Conteúdo
+
+- VLAN (Virtual Local Area Network)
+- Vantagens das VLANs
+- Tipos de VLAN
+- Configuração de VLAN em switches
+- Trunking
+- Protocolo 802.1Q
+- Comunicação entre VLANs
+
+---
+
+ 🧩 VLAN (Virtual LAN)
+
+Uma **VLAN (Virtual Local Area Network)** permite dividir uma rede física em **várias redes lógicas**, mesmo utilizando o mesmo switch.
+
+Isso ajuda a:
+
+- Melhorar a organização da rede
+- Aumentar a segurança
+- Reduzir tráfego desnecessário
+
+Exemplo:
+
+```
+
+Switch
+├── VLAN 10 → Departamento Financeiro
+├── VLAN 20 → Departamento RH
+└── VLAN 30 → Departamento TI
+
+````
+
+Mesmo conectados ao **mesmo switch**, os dispositivos ficam em **redes separadas**.
+
+---
+
+ ✅ Vantagens das VLANs
+
+- Melhor organização da rede
+- Maior segurança
+- Redução de broadcast
+- Melhor desempenho da rede
+- Facilidade de gerenciamento
+
+---
+
+ 🔹 Tipos de VLAN
+
+ VLAN de Dados
+Utilizada para o tráfego normal de dados da rede.
+
+ VLAN de Voz
+Usada para equipamentos de **telefonia IP**.
+
+ VLAN de Gerenciamento
+Utilizada para **gerenciar switches e equipamentos de rede**.
+
+ VLAN Nativa
+VLAN padrão utilizada em conexões **trunk**.
+
+---
+
+ ⚙️ Criando uma VLAN no Switch
+
+Exemplo de configuração em um switch Cisco:
+
+```bash
+Switch(config)# vlan 10
+Switch(config-vlan)# name Financeiro
+Switch(config-vlan)# exit
+````
+
+Associando uma porta à VLAN:
+
+```bash
+Switch(config)# interface fa0/1
+Switch(config-if)# switchport mode access
+Switch(config-if)# switchport access vlan 10
+```
+
+---
+
+ 🔗 Trunking
+
+O **trunk** permite que **várias VLANs passem pelo mesmo link entre switches**.
+
+Isso é necessário quando temos **mais de um switch na rede**.
+
+Exemplo:
+
+```
+Switch 1 ===== trunk ===== Switch 2
+```
+
+Nesse link podem trafegar várias VLANs.
+
+---
+
+ 🏷 Protocolo 802.1Q
+
+O **IEEE 802.1Q** é o padrão utilizado para identificar as VLANs dentro de um link trunk.
+
+Ele adiciona uma **tag (etiqueta)** ao frame Ethernet contendo o ID da VLAN.
+
+---
+
+ ⚙️ Configurando uma porta Trunk
+
+```bash
+Switch(config)# interface fa0/24
+Switch(config-if)# switchport mode trunk
+```
+
+Esse comando permite que **múltiplas VLANs passem por essa interface**.
+
+---
+
+ 🔄 Comunicação entre VLANs
+
+Por padrão, **VLANs diferentes não se comunicam entre si**.
+
+Para permitir comunicação entre VLANs é necessário utilizar:
+
+* **Roteador (Router-on-a-stick)**
+* **Switch camada 3 (Layer 3 Switch)**
+
+Exemplo:
+
+```
+VLAN 10 → Router → VLAN 20
+```
+
+O roteador faz o **roteamento entre VLANs**.
+
+---
+
+ 📚 Conclusão
+
+No **Módulo 3**, aprendemos como segmentar redes utilizando VLANs e como configurar switches para suportar essa divisão lógica.
+
+Esses conceitos são essenciais para:
+
+* organização de redes corporativas
+* segurança da rede
+* redução de tráfego broadcast
+* gerenciamento eficiente de infraestrutura
+
+---
+
