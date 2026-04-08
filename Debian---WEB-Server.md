@@ -1,12 +1,14 @@
-Exit - Logout ou deslogar
-(~) - diretório padrão
-# - usuário root
-pwd - exibe o diretório atual que estou
-$ - usuário
-shut down -h now - desliga o computador
-reboot - reinicia
-clear - limpa a tela com os códigos
-(CD /)change diretory - escolhe diretório
+### Anotações Códigos Debian
+
+ Exit - Logout ou deslogar
+ (~) - diretório padrão
+ - usuário root
+1° pwd - exibe o diretório atual que estou
+2° $ - usuário
+3° shut down -h now - desliga o computador
+4° reboot - reinicia
+5° clear - limpa a tela com os códigos
+6° (CD /)change diretory - escolhe diretório
 / - RAIZ
 ls - lista de diretório
 home - diretório de usuários
