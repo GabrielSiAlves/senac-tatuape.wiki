@@ -88,3 +88,21 @@ Se temos:
 - Resistência = 6Ω  
 
 Corrente:
+
+I = V / R
+
+I = 12 / 6
+
+I = 2A
+
+---
+
+---
+
+## 🎯 Objetivo
+
+O objetivo deste conteúdo é fornecer uma base sólida em elétrica básica, permitindo:
+
+- Compreender circuitos elétricos  
+- Realizar cálculos simples  
+- Aplicar conceitos em projetos práticos  
