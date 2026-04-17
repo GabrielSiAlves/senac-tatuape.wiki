@@ -1,6 +1,6 @@
 # Projeto Tomcat - Servidor de aplicações Java
 
-Passo 1)
+## Passo 1)
 Instalar o Linux
 - 1 placa de rede
 - Instalar apenas o sistema básico e SSH
@@ -12,21 +12,20 @@ mudar no virtual box a rede para o modo bridge
 ping no google.com
 PC real -> (ping) Debian
 
-Passo 2)
+## Passo 2)
 Instalar o java no Linux
-apt install default-jdk
-java -version
-javac -version
+- apt install default-jdk
+- java -version
+- javac -version
 
-Passo 3)
-instalar o apache tomcat 11
-apt install tomcat11 tomcat11-admin tomcat11-examples tomcat11-docs
+## Passo 3)
+Instalar o apache tomcat 11
+- apt install tomcat11 tomcat11-admin tomcat11-examples tomcat11-docs
+- systemctl status tomcat11
 
-systemctl status tomcat11
-no navegador para testar e ver se funcionou 
-é só digitar --> IP do Servidor:8080
+No navegador para testar e ver se funcionou é só digitar --> IP do Servidor:8080
 
-Passo 4) Criar um admin para gerenciar remotamente o servidor tomcat
+## Passo 4) Criar um admin para gerenciar remotamente o servidor tomcat
 
 cd /etc/tomcat11
 
@@ -35,7 +34,7 @@ cp tomcat-users.xml tomcat users.xml.bkp
 user username =admin
 systemctl restart tomcat11
 
-Passo 5)
+## Passo 5)
 Instalar o Banco de dados MySQL Oracle
 apt install gnupg (chaves criptografadas)
 
