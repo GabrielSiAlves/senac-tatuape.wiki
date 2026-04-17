@@ -65,3 +65,21 @@ Exemplo de aula (agenda de contatos)
 Banco de dados:
 
 script:
+No script acessar o terminal sql:
+mysql -u root -p
+
+CRTL + L = Limpar a tela
+show databases; = mostra as informações
+´´´
+create database agenda; = cria o banco de dados agenda
+
+use agenda; = seleciona e usa o banco de dados AGENDA
+---
+create table contatos(
+ idcon int primary key auto_increment,
+ nome varchar(30) not null,
+ fone varchar(15) not null,
+ email varchar(30)
+);
+´´´
+describe contatos; (descrever a tabela)
