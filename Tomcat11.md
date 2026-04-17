@@ -97,4 +97,5 @@ create table contatos(
 # Configuração/Manager TOMCAT11
 
 - No navegador digitar o IP_DO_SERVIDOR:8080
+
 Clicar em web manager app
