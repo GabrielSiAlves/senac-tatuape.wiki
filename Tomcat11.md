@@ -99,3 +99,16 @@ create table contatos(
 - No navegador digitar o IP_DO_SERVIDOR:8080
 
 Clicar em web manager app
+
+---
+
+# AULA - 22/04
+
+Comandos para criar um usuário administrador:
+
+- mysql -u root -p
+- create user 'dba'@'%' identified by '123@senac';
+- flush privileges;
+- grant all privileges on *.* to 'dba'@'%';
+- flush privileges; 
+- CRTL + D pra sair
